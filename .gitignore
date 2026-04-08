@@ -1,0 +1,64 @@
+# Raw and processed sequencing data
+data/raw/
+data/processed/
+*.fastq.gz
+*.fastq
+
+# Genome and resource files (too large — download from NCBI/Ensembl)
+genome/*.fa
+genome/*.fa.gz
+genome/*.fai
+genome/*.dict
+genome/*.bwt.2bit.64
+genome/*.pac
+genome/*.ann
+genome/*.amb
+genome/*.sa
+genome/*.0123
+
+# Known variant sites for BQSR
+resources/*.vcf.gz
+resources/*.vcf.gz.tbi
+resources/*.vcf
+
+# BAM files (large alignment outputs)
+results/aligned/*.bam
+results/aligned/*.bai
+results/aligned/*.sam
+results/aligned/*.recal.table
+
+# GVCF files (regeneratable from BAMs)
+results/gvcf/
+
+# GenomicsDB workspace (binary, large)
+results/vcf/genomicsdb/
+
+# SnpEff database (downloaded by pipeline)
+snpeff_data/
+
+# Tool binaries
+tools/
+
+# Java temporary files
+*.tmp
+*.fifo
+*.vcf.idx
+
+# Logs
+logs/
+
+# R temp files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python temp files
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Windows and macOS junk
+.DS_Store
+Thumbs.db
+desktop.ini
